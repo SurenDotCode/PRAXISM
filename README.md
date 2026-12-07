@@ -1,7 +1,7 @@
 # Praxism
 
 **Turn ideas into action. One step at a time.**
-Tell Praxism your idea like, i want to start a clothing brand. The moment you press enter Praxism makes a list of question for you based on your rough idea, answering those questions gives clearer overview on your own idea which you had a rough though about. Now based on the answers of your question it creates a to do list to follow to turn you idea into action.
+Tell Praxism your idea like, i want to start a clothing brand. The moment you press enter Praxism makes a list of questions for you based on your rough idea, answering those questions gives clearer overview on your own idea which you had a rough though about. Now based on the answers of your questions it creates a to do list to follow to turn you idea into action.
 
 so, Praxism actually gave clearer idea of your own idea, gave a practical to-do list according to your answers to the questions it prepared 
 basically "praxis" which turns your idea into actions hence "Praxism"
